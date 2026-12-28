@@ -1,0 +1,1 @@
+Come leggere del testo da tastiera in modo bloccante, simile a getline

@@ -20,3 +20,4 @@ file che descrive cosa viene fatto in quella lezione.
 - **lezione_0310_click_mouse**:    Come leggere gli eventi di click del mouse
 - **lezione_0400_tasti**:    Come leggere la pressione continua dei tasti freccia
 - **lezione_0410_pressione_rilascio_tasti**:    Come rilevare la pressione e il rilascio dei tasti
+- **lezione_0420_input_testo**:    Come leggere del testo da tastiera in modo bloccante, simile a getline
